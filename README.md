@@ -38,11 +38,11 @@ This is due to the inverse square law (I0/R^2) being derived and substituted int
 ### 3. Threat Scoring  
 TTC is mapped to a baseline threat level:
 
-- \( TTC \leq 1 \) → Level 5 (**Critical**)  
-- \( TTC \leq 2 \) → Level 4  
-- \( TTC \leq 3 \) → Level 3  
-- \( TTC \leq 5 \) → Level 2  
-- \( TTC \leq 8 \) → Level 1  
+- TTC < 5  → Level 5 (**Critical**)  
+- TTC < 2  → Level 4  
+- TTC < 3  → Level 3  
+- TTC < 5  → Level 2  
+- TTC < 8  → Level 1  
 - Otherwise → Level 0 (**Safe**)  
 
 The score is then adjusted by frequency change to account for acceleration/deceleration.
