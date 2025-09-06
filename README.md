@@ -18,30 +18,22 @@ It demonstrates how changes in sound intensity and frequency can be used to clas
 ## 📐 Mathematical Formulation
 
 ### 1. Auditory Looming  
-We approximate looming from the derivative of the logarithm of intensity. Since decibels are already a log scale, the formula becomes:
+Auditory Looming is defined as dI/dt/I (derivitive of intensity over intensity). Intensity is then converted to decibels and derived to obtain the equation:
 
-\[
-L = 0.2303 \cdot \frac{\Delta dB}{\Delta t}
-\]
+L = 0.2303 * dB/dt
 
 where:
-- \( \Delta dB \) is the change in sound level over time  
-- \( 0.2303 = \ln(10)/10 \), the conversion factor from dB slope to natural log intensity slope  
+- dB/dt is the change in sound level over time  
+- (0.2303 = ln(10)/10), the conversion factor from dB slope to natural log intensity slope  
 
 ---
 
 ### 2. Time-to-Collision (TTC)  
 TTC is derived from looming as:
 
-\[
-TTC = \frac{2}{L}
-\]
+TTC = 2/L
 
-Special cases:
-- If \( L \approx 0 \), then \( TTC \to \infty \) (no collision risk).  
-- If \( L < 0 \), the object is receding.  
-
----
+This is due to the inverse square law (I0/R^2) being derived and substituted into the looming formula. TTC is in units of 1/time.
 
 ### 3. Threat Scoring  
 TTC is mapped to a baseline threat level:
